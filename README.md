@@ -1,2 +1,3 @@
-# esp32-iot-system
-Concept design for ESP32-based IoT automation system.
+# ESP32 IoT System ⚙️
+A conceptual IoT system by Richard Navarro — The Founder of Sovraxion Tech Labs.  
+Focus: sensor automation + cloud logging.
